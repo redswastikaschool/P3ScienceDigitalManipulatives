@@ -8,7 +8,7 @@
 /* Links made before this page existed (such as #ch3-float), Home Screen icons, and people who ticked
    "Go straight to the book" all skip this page. Add ?home to the address to see it again. */
 (function(){
- var h=location.hash,go=/^#(ch\d-\w+|home)$/.test(h);
+ var h=location.hash,go=/^#ch\d-\w+$/.test(h);
  try{go=go||!/[?&]home\b/.test(location.search)&&(navigator.standalone===true||matchMedia('(display-mode: standalone)').matches||localStorage.getItem('p3-skip-intro')==='1')}catch(e){}
  if(go)location.replace('book.html'+h);
 })();
