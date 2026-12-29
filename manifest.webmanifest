@@ -2,7 +2,7 @@
   "name": "P3 Science Digital Manipulatives",
   "short_name": "P3 Science",
   "description": "An interactive science book for Primary 3 pupils.",
-  "start_url": "./",
+  "start_url": "./book.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",

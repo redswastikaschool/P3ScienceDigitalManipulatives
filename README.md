@@ -12,27 +12,29 @@ An interactive science book for Primary 3 pupils, made for an iPad held sideways
 
 Every chapter ends with a 10-question quiz. A picture explains each answer.
 
+The website opens on a front page (`index.html`) with a tour, the chapters, a how-to guide and privacy notes. The book itself is `book.html`. Older links that end in a page name, such as `#ch3-float`, still go straight to that page. Anyone who ticked *Go straight to the book next time* can add `?home` to the address to see the front page again.
+
 Pupils drag, tap, sort and test their way through each idea. Every page has teacher notes with questions to ask and common mistakes to watch for.
 
 ## Put it online with GitHub Pages
 
 1. Create a new repository on GitHub. On a free account, choose **Public**.
-2. Choose **Add file**, then **Upload files**. Add `index.html`, `manifest.webmanifest`, `README.md` and the `icons` folder, then choose **Commit changes**.
+2. Choose **Add file**, then **Upload files**. Add `index.html`, `book.html`, `manifest.webmanifest`, `README.md` and the `icons`, `shots` and `fonts` folders, then choose **Commit changes**.
 3. Open **Settings**, then **Pages**.
 4. Under **Branch**, choose `main` and `/ (root)`, then choose **Save**.
 5. Wait a few minutes and refresh the page. The link to your book appears at the top.
 
 The link looks like `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`.
 
-Keep the name `index.html`. GitHub Pages opens that file first.
+Keep the names `index.html` (the front page, which GitHub Pages opens first) and `book.html` (the book).
 
-To add a new chapter later, upload the new `index.html` over the old one. The link stays the same.
+To add a new chapter later, save the new book as `book.html` and upload it over the old `book.html`. Do not upload it as `index.html`, because that would replace the front page. The link stays the same.
 
 ## Use it in class
 
 - **iPad:** open the link in Safari, choose **Share**, then **Add to Home Screen**. The book gets its own icon, named P3 Science, and opens without the browser bars.
-- **Offline:** the pictures, fonts and activities are all inside `index.html`, so a downloaded copy works without the internet.
-- **Go straight to a page:** add its name to the link, for example `#ch1-water`, `#ch2-fungi`, `#ch3-strong`, `#ch4-mango`, `#ch5-raise`, `#ch6-pull` or `#ch7-crane`.
+- **Offline:** the pictures, fonts and activities are all inside `book.html`, so a downloaded copy works without the internet.
+- **Go straight to a page:** add its name to the end of the link, for example `#ch1-water`, `#ch2-fungi`, `#ch3-strong`, `#ch4-mango`, `#ch5-raise`, `#ch6-pull` or `#ch7-crane`.
 - **Next button:** it moves through the parts of a page first. **Next activity** appears only when the page is finished. To jump ahead, use the page menu at the top.
 - **Next class:** on the last page of each chapter, choose **Start this chapter again** to clear the progress on that device.
 
@@ -45,4 +47,4 @@ The book has no log-in, tracking or adverts. Progress is saved only on the devic
 © 2027 Jasper Ang
 
 - Some of the characters and objects were made with Canva. All other drawings are original to this book.
-- Fonts: [Andika](https://software.sil.org/andika/) and [Grandstander](https://github.com/Etcetera-Type-Co/Grandstander), under the SIL Open Font License 1.1.
+- Fonts: [Andika](https://software.sil.org/andika/) and [Grandstander](https://github.com/Etcetera-Type-Co/Grandstander), under the SIL Open Font License 1.1. The front page uses Fredoka and Inter, under the same licence (see `fonts`).
